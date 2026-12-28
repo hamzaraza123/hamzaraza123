@@ -40,7 +40,9 @@ Computer Science student at **Habib University**, Karachi. I build AI systems an
 
 <img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" title="PostgreSQL"> <img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" title="MongoDB"> <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker"> <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git"> <img src="https://skillicons.dev/icons?i=selenium" height="48" alt="Selenium" title="Selenium"> <img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman" title="Postman"> <img src="https://skillicons.dev/icons?i=latex" height="48" alt="LaTeX" title="LaTeX">
 
-PowerBI, n8n, SCORM, MS Office
+<img src="https://raw.githubusercontent.com/hamzaraza123/hamzaraza123/main/assets/powerbi.png" height="48" alt="Power BI" title="Power BI"> <img src="https://raw.githubusercontent.com/hamzaraza123/hamzaraza123/main/assets/n8n.png" height="48" alt="n8n" title="n8n"> <img src="https://raw.githubusercontent.com/hamzaraza123/hamzaraza123/main/assets/msoffice.png" height="48" alt="Microsoft Office" title="Microsoft Office">
+
+SCORM
 
 ## Contact
 

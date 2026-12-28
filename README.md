@@ -6,11 +6,11 @@ Computer Science student at **Habib University**, Karachi. I build AI systems an
 
 | Project | What it does | Built with |
 |---|---|---|
-| [ErrorOps](https://github.com/hamzaraza123/ErrorOps) | Reproduces a bug in Docker, tests and validates fixes, then opens a pull request | <img src="https://skillicons.dev/icons?i=py,fastapi,nextjs,docker" height="28" alt="Python, FastAPI, Next.js, Docker"> |
-| [UniPlay](https://github.com/Aashir27/UniPlay) | Finding, scheduling and joining university sports games (team project) | <img src="https://skillicons.dev/icons?i=nextjs,ts,prisma,postgres" height="28" alt="Next.js, TypeScript, Prisma, PostgreSQL"> |
-| [Aansu.ai](https://github.com/hamzaraza123/Aansu.ai) | Turns everyday annoyances into classical Urdu elegies | <img src="https://skillicons.dev/icons?i=react,express,mongodb" height="28" alt="React, Express, MongoDB"><br>Gemini, Groq |
-| [Tweet Sentiment Analyser](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser) | Desktop app for tweet and CSV sentiment analysis | <img src="https://skillicons.dev/icons?i=py" height="28" alt="Python"><br>NLTK, TextBlob, Tkinter |
-| [SisyphusSuite](https://github.com/hamzaraza123/SisyphusSuite) | Deliberately frustrating mini-games, built in about 2 hours | <img src="https://skillicons.dev/icons?i=react,vite" height="28" alt="React, Vite"> |
+| [ErrorOps](https://github.com/hamzaraza123/ErrorOps) | Reproduces a bug in Docker, tests and validates fixes, then opens a pull request | <img src="https://skillicons.dev/icons?i=py" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=fastapi" height="28" alt="FastAPI" title="FastAPI"> <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker"> |
+| [UniPlay](https://github.com/Aashir27/UniPlay) | Finding, scheduling and joining university sports games (team project) | <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=prisma" height="28" alt="Prisma" title="Prisma"> <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL"> |
+| [Aansu.ai](https://github.com/hamzaraza123/Aansu.ai) | Turns everyday annoyances into classical Urdu elegies | <img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=express" height="28" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=mongodb" height="28" alt="MongoDB" title="MongoDB"><br>Gemini, Groq |
+| [Tweet Sentiment Analyser](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser) | Desktop app for tweet and CSV sentiment analysis | <img src="https://skillicons.dev/icons?i=py" height="28" alt="Python" title="Python"><br>NLTK, TextBlob, Tkinter |
+| [SisyphusSuite](https://github.com/hamzaraza123/SisyphusSuite) | Deliberately frustrating mini-games, built in about 2 hours | <img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=vite" height="28" alt="Vite" title="Vite"> |
 
 ## Research
 
@@ -26,19 +26,19 @@ Computer Science student at **Habib University**, Karachi. I build AI systems an
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,ts,cpp,c,html,css" alt="Python, TypeScript, C++, C, HTML, CSS">
+<img src="https://skillicons.dev/icons?i=py" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=ts" height="48" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++" title="C++"> <img src="https://skillicons.dev/icons?i=c" height="48" alt="C" title="C"> <img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML" title="HTML"> <img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS" title="CSS">
 
 **Web**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,express,fastapi" alt="React, Next.js, Node.js, NestJS, Express, FastAPI">
+<img src="https://skillicons.dev/icons?i=react" height="48" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js" title="Node.js"> <img src="https://skillicons.dev/icons?i=nestjs" height="48" alt="NestJS" title="NestJS"> <img src="https://skillicons.dev/icons?i=express" height="48" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI" title="FastAPI">
 
 **AI** (plus LLM fine-tuning and ensembles)
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV">
+<img src="https://skillicons.dev/icons?i=pytorch" height="48" alt="PyTorch" title="PyTorch"> <img src="https://skillicons.dev/icons?i=opencv" height="48" alt="OpenCV" title="OpenCV">
 
 **Data and tools**
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,selenium,postman,latex" alt="PostgreSQL, MongoDB, Docker, Git, Selenium, Postman, LaTeX">
+<img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" title="PostgreSQL"> <img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" title="MongoDB"> <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker"> <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git"> <img src="https://skillicons.dev/icons?i=selenium" height="48" alt="Selenium" title="Selenium"> <img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman" title="Postman"> <img src="https://skillicons.dev/icons?i=latex" height="48" alt="LaTeX" title="LaTeX">
 
 PowerBI, n8n, SCORM, MS Office
 

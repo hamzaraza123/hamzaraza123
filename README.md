@@ -48,3 +48,5 @@ SCORM
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-hamza-raza-7b3772296)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=hamzaraza2004@gmail.com&su=Reaching%20out%20from%20your%20GitHub%20profile&body=Hi%20Hamza%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20get%20in%20touch%20about%20)
+
+hamzaraza2004@gmail.com

@@ -12,6 +12,10 @@ Computer Science student at **Habib University**, Karachi. I build AI systems an
 | [Tweet Sentiment Analyser](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser) | Desktop app for tweet and CSV sentiment analysis | <img src="https://skillicons.dev/icons?i=py" height="28" alt="Python" title="Python"><br>NLTK, TextBlob, Tkinter |
 | [SisyphusSuite](https://github.com/hamzaraza123/SisyphusSuite) | Deliberately frustrating mini-games, built in about 2 hours | <img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=vite" height="28" alt="Vite" title="Vite"> |
 
+## Open source
+
+- **[Pakistani Number Plate Dataset](https://huggingface.co/datasets/HamzaRaza2/pk-plate-dataset)** (Hugging Face): 1,550 vehicle photos for plate detection and recognition. I corrected the bounding boxes and added 1,441 reviewed plate transcriptions to a [public detection dataset](https://universe.roboflow.com/numberplatepakistan/pakistani_license_number_plates) (CC BY 4.0).
+
 ## Research
 
 - Co-authored a paper for the **CLEF 2026 CheckThat! Lab** (Task 2, numerical claim verification). Our team ranked 1st of 21 on False-class F1 on the hidden English test set.
